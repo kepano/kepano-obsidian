@@ -1,20 +1,20 @@
 ---
-categories:
-  - "[[Posts]]"
-  - "[[Clippings]]"
-created: 2023-09-14
+catégories:
+  - "[[Publications]]"
+  - "[[Captures web]]"
+création: 2023-09-14
 url: https://stephango.com/evergreen-notes
-author:
+auteur:
   - "[[Steph Ango]]"
-published: 2022-09-16
-topics:
+publication: 2022-09-16
+sujets:
   - "[[Evergreen]]"
 tags:
   - 0🌲
-status:
-  - "[[Published]]"
+statut:
+  - "[[Publié]]"
 ---
-Using [[evergreen]] notes in Obsidian has been the most impactful change to how I think.
+Using [[Evergreen]] notes in Obsidian has been the most impactful change to how I think.
 
 Evergreen notes allow you to think about complex ideas by building them up from smaller composable ideas.
 

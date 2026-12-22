@@ -1,0 +1,239 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Films"))
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Nom
+  note.dernière-activité:
+    displayName: Dernière activité
+  note.évaluation:
+    displayName: Évaluation
+  note.année:
+    displayName: Année
+  note.réalisateur:
+    displayName: Réalisateur
+  note.genre:
+    displayName: Genre
+  note.distribution:
+    displayName: Distribution
+  note.scoreImdb:
+    displayName: IMDb
+  note.scoreRT:
+    displayName: RT
+  note.durée:
+    displayName: Durée
+  note.à-voir:
+    displayName: Ajout
+views:
+- type: table
+  name: Tout
+  order:
+  - file.name
+  - note.année
+  - note.réalisateur
+  - note.évaluation
+  - note.dernière-activité
+  - note.intrigue
+  - genre
+  sort:
+  - property: note.réalisateur
+    direction: ASC
+  - property: note.intrigue
+    direction: ASC
+  columnSize:
+    file.name: 193
+    note.réalisateur: 205
+    note.intrigue: 233
+    note.genre: 261
+- type: table
+  name: À voir
+  filters:
+    and:
+    - note["dernière-activité"].isEmpty()
+    - note["évaluation"].isEmpty()
+  order:
+  - file.name
+  - note.année
+  - scoreImdb
+  - scoreRT
+  - note.durée
+  - note.à-voir
+  - note.réalisateur
+  - genre
+  sort:
+  - property: scoreImdb
+    direction: DESC
+  - property: scoreRT
+    direction: DESC
+  - property: note.à-voir
+    direction: DESC
+  - property: file.name
+    direction: ASC
+  - property: note.réalisateur
+    direction: ASC
+  columnSize:
+    file.name: 283
+    note.année: 68
+    note.scoreRT: 67
+    note.réalisateur: 238
+- type: table
+  name: Favoris
+  filters:
+    and:
+    - note["évaluation"] > 6
+  order:
+  - file.name
+  - note.réalisateur
+  - note.année
+  - genre
+  - note.évaluation
+  - ratingImdb
+  - note.dernière-activité
+  sort:
+  - property: file.name
+    direction: ASC
+  - property: ratingImdb
+    direction: DESC
+  columnSize:
+    file.name: 283
+    note.réalisateur: 221
+    note.année: 68
+- type: table
+  name: Derniers visionnages
+  filters:
+    and:
+    - '!note["dernière-activité"].isEmpty()'
+  order:
+  - file.name
+  - note.année
+  - note.évaluation
+  - note.dernière-activité
+  - note.réalisateur
+  - genre
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: file.name
+    direction: ASC
+  limit: 20
+- type: table
+  name: Acteur
+  filters:
+    and:
+    - list(note["distribution"]).contains(this)
+  order:
+  - file.name
+  - note.année
+  - note.réalisateur
+  - genre
+  - ratingImdb
+  sort:
+  - property: ratingImdb
+    direction: DESC
+- type: table
+  name: Genre
+  filters:
+    and:
+    - list(genre).contains(this)
+  order:
+  - file.name
+  - note.évaluation
+  - note.année
+  - note.réalisateur
+  - note.dernière-activité
+  - genre
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: genre
+    direction: ASC
+  - property: note.évaluation
+    direction: DESC
+  columnSize:
+    note.réalisateur: 166
+    note.dernière-activité: 115
+- type: table
+  name: Réalisateur
+  filters:
+    and:
+    - list(note["réalisateur"]).contains(this)
+  order:
+  - file.name
+  - note.année
+  - note.évaluation
+  - note.dernière-activité
+  - note.distribution
+  - genre
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: note.évaluation
+    direction: ASC
+  - property: note.année
+    direction: DESC
+  columnSize:
+    file.name: 186
+    note.année: 79
+    note.évaluation: 96
+    note.genre: 243
+- type: table
+  name: Bande originale
+  filters:
+    and:
+    - list(note["musique"]).contains(this)
+  order:
+  - file.name
+  - note.année
+  - note.évaluation
+  - note.dernière-activité
+  - note.distribution
+  - genre
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: note.évaluation
+    direction: ASC
+  - property: note.année
+    direction: DESC
+  columnSize:
+    file.name: 186
+    note.année: 79
+    note.évaluation: 96
+    note.genre: 243
+- type: table
+  name: Salle de cinéma
+  filters:
+    and:
+    - file.links.contains(this.file)
+  order:
+  - file.name
+  - note.évaluation
+  - note.dernière-activité
+  - note.année
+  - scoreImdb
+  - note.durée
+  - scoreRT
+  - note.à-voir
+  - note.réalisateur
+  - genre
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: scoreImdb
+    direction: DESC
+  - property: scoreRT
+    direction: DESC
+  - property: note.à-voir
+    direction: DESC
+  - property: file.name
+    direction: ASC
+  - property: note.réalisateur
+    direction: ASC
+  columnSize:
+    file.name: 283
+    note.évaluation: 94
+    note.année: 68
+    note.scoreRT: 67
+    note.réalisateur: 238
+    note.genre: 243

@@ -1,0 +1,52 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Réunions"))
+  - '!file.name.contains("Modèle")'
+properties:
+  note.date:
+    displayName: Date
+  note.personnes:
+    displayName: Personnes
+  note.type:
+    displayName: Type
+  file.name:
+    displayName: Réunion
+  note.organisation:
+    displayName: Organisation
+views:
+- type: table
+  name: Réunions
+  order:
+  - file.name
+  - date
+  - type
+  - note.personnes
+  sort:
+  - property: date
+    direction: ASC
+- type: table
+  name: Personne
+  filters:
+    and:
+    - list(note["personnes"]).contains(this)
+  order:
+  - file.name
+  - date
+  - type
+  - note.personnes
+  sort:
+  - property: date
+    direction: ASC
+- type: table
+  name: Type
+  filters:
+    and:
+    - list(type).contains(this)
+  order:
+  - file.name
+  - date
+  - note.personnes
+  - note.organisation
+  sort:
+  - property: date
+    direction: DESC

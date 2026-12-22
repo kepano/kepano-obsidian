@@ -1,0 +1,6 @@
+---
+tags:
+  - catégories
+---
+
+![[Recettes.base]]

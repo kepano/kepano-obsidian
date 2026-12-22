@@ -1,0 +1,36 @@
+filters:
+  and:
+  - '!file.ext.containsAny("base", "md", "pdf", "canvas")'
+formulas:
+  Embeds: if(file.embeds[0].containsAny("jpg","gif","webp","jpeg","avif"), file.embeds[0])
+  Date: if(note["création"],note["création"],if(note["début"],note["début"]))
+  links: file.backlinks
+properties:
+  formula.links:
+    displayName: Liens
+views:
+- type: cards
+  name: Images
+  filters:
+    and:
+    - this.file.hasLink(file)
+  order: []
+  sort:
+  - property: file.name
+    direction: ASC
+  image: file.file
+  cardSize: 70
+- type: cards
+  name: Toutes les images
+  image: file.file
+  imageFit: ''
+- type: table
+  name: Pièces jointes inutilisées
+  filters:
+    and:
+    - formula.links.isEmpty()
+  order:
+  - file.name
+  - formula.links
+  columnSize:
+    file.name: 414

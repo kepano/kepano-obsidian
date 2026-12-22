@@ -1,0 +1,33 @@
+filters:
+  and:
+  - '!file.name.contains("Modèle")'
+  - note["catégories"].contains(link("Personnes"))
+formulas:
+  Age: (now() - note["anniversaire"]).years.floor()
+properties:
+  file.name:
+    displayName: Nom
+  note.tags:
+    displayName: Mots-clés
+  note.anniversaire:
+    displayName: Anniversaire
+views:
+- type: table
+  name: Toutes les personnes
+  order:
+  - file.name
+  - tags
+  - note.anniversaire
+  - formula.Age
+  sort:
+  - property: file.name
+    direction: ASC
+  - property: tags
+    direction: ASC
+  - property: formula.Age
+    direction: DESC
+  - property: note.anniversaire
+    direction: DESC
+  columnSize:
+    note.tags: 209
+    formula.Age: 99

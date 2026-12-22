@@ -1,0 +1,40 @@
+filters:
+  and:
+  - file.path != this.file.path
+formulas:
+  LinksOverlap: formula.Related.length
+  Related: list(this.file.links).filter(list(file.links).containsAny(value)).unique()
+  BacklinksCount: file.backlinks.length
+  TagsOverlap: list(this.file.tags).filter(list(file.tags).containsAny(value)).unique().length
+properties:
+  formula.LinksOverlap:
+    displayName: Liens en commun
+  file.name:
+    displayName: Nom
+  formula.BacklinksCount:
+    displayName: Nombre de rétroliens
+  formula.TagsOverlap:
+    displayName: Mots-clés en commun
+  formula.Related:
+    displayName: Liens
+views:
+- type: table
+  name: Notes associées
+  filters:
+    or:
+    - formula.LinksOverlap > 2
+    - file.hasLink(this)
+    - this.file.hasLink(file)
+  order:
+  - file.name
+  - formula.Related
+  sort:
+  - property: formula.LinksOverlap
+    direction: DESC
+  - property: formula.TagsOverlap
+    direction: DESC
+  - property: formula.BacklinksCount
+    direction: DESC
+  limit: 20
+  columnSize:
+    file.name: 220

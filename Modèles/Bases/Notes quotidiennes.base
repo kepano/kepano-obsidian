@@ -1,0 +1,72 @@
+filters:
+  or:
+  - file.name.contains(this.file.name)
+  - note["création"].toString().contains(this.file.name)
+  - note["début"].toString().contains(this.file.name)
+  - note["fin"].toString().contains(this.file.name)
+  - file.links.contains(this.file)
+properties:
+  file.name:
+    displayName: Entrée
+  note.catégories:
+    displayName: Catégories
+  note.création:
+    displayName: Création
+  note.tags:
+    displayName: Mots-clés
+views:
+- type: table
+  name: Notes quotidiennes
+  filters:
+    and:
+    - '!file.tags.contains("quotidien")'
+    - '!file.tags.contains("mensuel")'
+    - file.name != this.file.name
+  order:
+  - file.name
+  - note.création
+  - note.catégories
+  - tags
+  sort:
+  - property: tags
+    direction: ASC
+  - property: note.création
+    direction: DESC
+  - property: file.name
+    direction: ASC
+  - property: note.catégories
+    direction: ASC
+  columnSize:
+    file.name: 287
+    note.création: 128
+    note.catégories: 119
+- type: table
+  name: Mensuel
+  filters:
+    and:
+    - '!file.tags.contains("quotidien")'
+    - '!file.tags.contains("mensuel")'
+    - file.name != this.file.name
+  order:
+  - file.name
+  - note.catégories
+  - note.création
+  sort:
+  - property: file.name
+    direction: ASC
+  - property: note.création
+    direction: DESC
+- type: table
+  name: Annuel
+  filters:
+    and:
+    - '!file.tags.contains("quotidien")'
+    - '!file.tags.contains("mensuel")'
+    - file.name != this.file.name
+  order:
+  - file.name
+  - note.catégories
+  - note.création
+  sort:
+  - property: note.création
+    direction: ASC

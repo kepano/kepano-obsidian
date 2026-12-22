@@ -1,0 +1,115 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Lieux"))
+  - '!file.name.contains("Modèle")'
+properties:
+  note.type:
+    displayName: Type
+  note.évaluation:
+    displayName: Évaluation
+  note.lieux:
+    displayName: Lieu
+  file.name:
+    displayName: Nom
+  note.dernière-activité:
+    displayName: Dernière activité
+views:
+- type: table
+  name: Lieux
+  order:
+  - file.name
+  - note.évaluation
+  - note.lieux
+  - type
+  - note.dernière-activité
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: type
+    direction: ASC
+  - property: note.lieux
+    direction: ASC
+  columnSize:
+    file.name: 162
+    note.lieux: 145
+    note.type: 199
+- type: table
+  name: Lieu
+  filters:
+    and:
+    - list(note["lieux"]).contains(this)
+  order:
+  - file.name
+  - type
+  - note.évaluation
+  - note.dernière-activité
+  sort:
+  - property: note.évaluation
+    direction: DESC
+  - property: note.dernière-activité
+    direction: DESC
+  - property: note.lieux
+    direction: ASC
+  columnSize:
+    note.type: 197
+- type: table
+  name: Type
+  filters:
+    and:
+    - list(type).contains(this)
+  order:
+  - file.name
+  - type
+  - note.évaluation
+  - note.dernière-activité
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: note.lieux
+    direction: ASC
+  columnSize:
+    note.type: 153
+- type: table
+  name: Notes associées
+  filters:
+    and:
+    - file.hasLink(this)
+    - '!tags.containsAny("villes", "pays")'
+  order:
+  - file.name
+  - note.évaluation
+  - note.lieux
+  - type
+  - note.dernière-activité
+  sort:
+  - property: note.évaluation
+    direction: DESC
+  - property: note.dernière-activité
+    direction: DESC
+  - property: type
+    direction: ASC
+  - property: note.lieux
+    direction: ASC
+  columnSize:
+    file.name: 162
+    note.évaluation: 65
+    note.lieux: 145
+    note.type: 199
+- type: table
+  name: Métatype
+  filters:
+    or:
+    - list(type).contains(this)
+    - list(type).containsAny(this["sujets"])
+  order:
+  - file.name
+  - type
+  - note.évaluation
+  - note.dernière-activité
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: note.lieux
+    direction: ASC
+  columnSize:
+    note.type: 153

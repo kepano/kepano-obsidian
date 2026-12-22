@@ -1,0 +1,39 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Captures web"))
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Titre
+  note.auteur:
+    displayName: Auteur
+  note.création:
+    displayName: Capture
+  note.publication:
+    displayName: Publication
+views:
+- type: table
+  name: Captures web
+  order:
+  - file.name
+  - note.auteur
+  - note.création
+  - note.publication
+  sort:
+  - property: note.création
+    direction: DESC
+  columnSize:
+    note.auteur: 140
+- type: table
+  name: Auteur
+  filters:
+    and:
+    - list(note["auteur"]).contains(this)
+  order:
+  - file.name
+  - note.auteur
+  - note.création
+  - note.publication
+  sort:
+  - property: note.capture
+    direction: DESC

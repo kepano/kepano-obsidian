@@ -1,0 +1,36 @@
+formulas:
+  Embeds: if(file.embeds[0].containsAny("jpg","gif","webp","jpeg","avif"), file.embeds[0])
+  Date: if(note["création"],note["création"],if(note["début"],note["début"]))
+views:
+- type: table
+  name: Tous les fichiers
+  order:
+  - file.name
+  - file.mtime
+  - file.path
+  - file.ext
+- type: cards
+  name: Images
+  filters:
+    and:
+    - '!file.ext.containsAny("base", "canvas", "pdf", "md")'
+  order:
+  - file.name
+  sort:
+  - property: file.name
+    direction: ASC
+  image: file.file
+- type: cards
+  name: Images dans les publications
+  filters:
+    and:
+    - '!formula.Embeds.isEmpty()'
+  order:
+  - file.name
+  - formula.Date
+  sort:
+  - property: file.name
+    direction: ASC
+  - property: date
+    direction: DESC
+  image: formula.Embeds

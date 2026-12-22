@@ -1,17 +1,17 @@
 ---
-categories:
-  - "[[Projects]]"
+catégories:
+  - "[[Projets]]"
 type:
   - "[[UI]]"
-org:
+organisation:
   - "[[Obsidian]]"
-year: 2020
+année: 2020
 url: https://minimal.guide
-status:
-  - "[[Active]]"
+statut:
+  - "[[Actif]]"
 ---
-## To-do
+## À faire
 
-- [x] Color schemes
-- [x] E-ink mode
-- [x] Mobile support
+- [x] Palettes de couleurs
+- [x] Mode encre électronique
+- [x] Compatibilité mobile

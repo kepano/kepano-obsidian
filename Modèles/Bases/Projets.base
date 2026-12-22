@@ -1,0 +1,32 @@
+filters:
+  and:
+  - '!file.name.contains("Modèle")'
+  - note["catégories"].contains(link("Projets"))
+properties:
+  note.statut:
+    displayName: Statut
+  note.url:
+    displayName: URL
+  file.name:
+    displayName: Nom
+  note.type:
+    displayName: Type
+  note.année:
+    displayName: Année
+views:
+- type: table
+  name: Tableau
+  order:
+  - file.name
+  - type
+  - note.année
+  - note.statut
+  - url
+  sort:
+  - column: note.statut
+    direction: ASC
+  - column: note.année
+    direction: DESC
+  columnSize:
+    file.name: 209
+    note.type: 199

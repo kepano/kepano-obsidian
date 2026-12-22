@@ -1,0 +1,30 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Recettes"))
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Nom
+  note.auteur:
+    displayName: Auteur
+  note.type:
+    displayName: Type
+  note.ingrédients:
+    displayName: Ingrédients
+  note.cuisine:
+    displayName: Cuisine
+  note.évaluation:
+    displayName: Évaluation
+views:
+- type: table
+  name: Recettes
+  order:
+  - file.name
+  - type
+  - cuisine
+  - note.auteur
+  - note.ingrédients
+  - note.évaluation
+  columnSize:
+    note.type: 201
+    note.cuisine: 174

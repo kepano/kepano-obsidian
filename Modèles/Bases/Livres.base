@@ -1,0 +1,57 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Livres"))
+  - '!file.name.contains("Modèle")'
+properties:
+  note.auteur:
+    displayName: Auteur
+  file.name:
+    displayName: Nom
+  note.année:
+    displayName: Année
+  note.genre:
+    displayName: Genre
+views:
+- type: table
+  name: Livres
+  order:
+  - file.name
+  - note.auteur
+  - length
+  - note.année
+  - note.évaluation
+  - note.sujets
+  - note.dernière-activité
+  sort:
+  - property: file.name
+    direction: ASC
+- type: table
+  name: Les mieux évalués
+  order:
+  - file.name
+  - note.évaluation
+  - note.dernière-activité
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+- type: table
+  name: Auteur
+  filters:
+    and:
+    - list(note["auteur"]).contains(this)
+  order:
+  - file.name
+  - note.année
+  - genre
+  sort:
+  - property: genre
+    direction: ASC
+- type: table
+  name: Genre
+  filters:
+    and:
+    - list(genre).contains(this)
+  order:
+  - file.name
+  - note.année
+  - genre

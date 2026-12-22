@@ -1,0 +1,48 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Albums"))
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Album
+  note.année:
+    displayName: Année
+  note.artiste:
+    displayName: Artiste
+  note.création:
+    displayName: Ajout
+  note.évaluation:
+    displayName: Évaluation
+  note.genre:
+    displayName: Genre
+views:
+- type: table
+  name: Albums
+  order:
+  - file.name
+  - note.artiste
+  - note.évaluation
+  - note.année
+  - genre
+- type: table
+  name: Artiste
+  filters:
+    and:
+    - list(note["artiste"]).contains(this)
+  order:
+  - file.name
+  - note.artiste
+  - note.évaluation
+  - note.année
+  - genre
+- type: table
+  name: Genre
+  filters:
+    and:
+    - list(genre).contains(this)
+  order:
+  - file.name
+  - note.artiste
+  - note.évaluation
+  - note.année
+  - genre

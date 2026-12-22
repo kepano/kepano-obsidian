@@ -1,0 +1,18 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Jeux de société"))
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Jeu
+  note.évaluation:
+    displayName: Évaluation
+  note.dernière-activité:
+    displayName: Dernière activité
+views:
+- type: table
+  name: Tableau
+  order:
+  - file.name
+  - note.évaluation
+  - note.dernière-activité

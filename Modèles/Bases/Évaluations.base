@@ -1,0 +1,39 @@
+filters:
+  and:
+  - note["évaluation"] > 0
+properties:
+  note.évaluation:
+    displayName: Évaluation
+  note.dernière-activité:
+    displayName: Dernière activité
+  file.name:
+    displayName: Nom
+  note.catégories:
+    displayName: Catégories
+views:
+- type: table
+  name: Évaluations
+  order:
+  - file.name
+  - note.évaluation
+  - note.dernière-activité
+  - note.catégories
+  sort:
+  - column: note.dernière-activité
+    direction: DESC
+  columnSize:
+    file.name: 238
+- type: table
+  name: Récent
+  filters:
+    and:
+    - note["dernière-activité"] > now() - "60d"
+  order:
+  - file.name
+  - note.évaluation
+  - note.dernière-activité
+  - note.catégories
+  sort:
+  - column: note.dernière-activité
+    direction: DESC
+  limit: 100

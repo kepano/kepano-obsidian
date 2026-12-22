@@ -1,0 +1,22 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Entreprises"))
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Entreprise
+  property.url:
+    displayName: Lien
+  note.url:
+    displayName: URL
+  note.personnes:
+    displayName: Personnes
+views:
+- type: table
+  name: Entreprises
+  order:
+  - file.name
+  - url
+  - note.personnes
+  columnSize:
+    note.url: 239

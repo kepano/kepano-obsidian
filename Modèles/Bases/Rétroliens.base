@@ -1,0 +1,31 @@
+filters:
+  and:
+  - file.hasLink(this)
+formulas:
+  Path: file.path
+properties:
+  note.création:
+    displayName: Date
+  file.name:
+    displayName: Titre
+  note.catégories:
+    displayName: Catégories
+views:
+- type: table
+  name: Rétroliens
+  order:
+  - file.name
+  - note.catégories
+  - note.création
+  sort:
+  - property: note.création
+    direction: DESC
+- type: table
+  name: Entrées récentes
+  order:
+  - file.name
+  - note.création
+  sort:
+  - property: note.création
+    direction: DESC
+  limit: 20

@@ -1,0 +1,15 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Podcasts"))
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Podcast
+  note.animateur:
+    displayName: Animateur
+views:
+- type: table
+  name: Tableau
+  order:
+  - file.name
+  - note.animateur

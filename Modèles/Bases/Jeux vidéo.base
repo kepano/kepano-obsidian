@@ -1,0 +1,45 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Jeux vidéo"))
+  - '!file.name.contains("Modèle")'
+display:
+  file.name: Jeux vidéo
+  note.année: Année
+  note.créateur: Créateur
+  note.évaluation: Évaluation
+  note.genre: Genre
+  note.dernière-activité: Dernière partie
+views:
+- type: table
+  name: Jeux vidéo
+  order:
+  - file.name
+  - note.créateur
+  - genre
+  - note.année
+  - note.évaluation
+  - note.dernière-activité
+- type: table
+  name: Studio
+  filters:
+    and:
+    - list(note["créateur"]).contains(this)
+  order:
+  - file.name
+  - note.créateur
+  - genre
+  - note.année
+  - note.évaluation
+  - note.dernière-activité
+- type: table
+  name: Genre
+  filters:
+    and:
+    - list(genre).contains(this)
+  order:
+  - file.name
+  - note.créateur
+  - genre
+  - note.année
+  - note.évaluation
+  - note.dernière-activité

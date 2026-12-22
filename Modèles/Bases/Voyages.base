@@ -1,0 +1,38 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Voyages"))
+  - '!file.name.contains("Modèle")'
+properties:
+  note.début:
+    displayName: Début
+  note.fin:
+    displayName: Fin
+  file.name:
+    displayName: Voyage
+  note.lieux:
+    displayName: Lieu
+views:
+- type: table
+  name: Tous les voyages
+  filters:
+    and:
+    - '!file.name.contains("Planification")'
+  order:
+  - file.name
+  - note.début
+  - note.fin
+  - note.lieux
+  sort:
+  - property: note.fin
+    direction: DESC
+  columnSize:
+    file.name: 255
+- type: table
+  name: Lieu
+  filters:
+    and:
+    - list(note["lieux"]).contains(this)
+  order:
+  - file.name
+  - note.début
+  - note.fin

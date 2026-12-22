@@ -1,0 +1,21 @@
+properties:
+  file.name:
+    displayName: Titre
+  note.statut:
+    displayName: Statut
+  note.publication:
+    displayName: Publication
+views:
+- type: table
+  name: Tout
+  filters:
+    and:
+    - list(note["catégories"]).contains(link("Publications"))
+    - '!file.name.contains("Modèle")'
+  order:
+  - file.name
+  - note.statut
+  - note.publication
+  sort:
+  - column: note.publication
+    direction: DESC

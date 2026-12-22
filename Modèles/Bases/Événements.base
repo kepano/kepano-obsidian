@@ -1,0 +1,46 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Événements"))
+  - '!file.name.contains("Modèle")'
+properties:
+  note.fin:
+    displayName: Fin
+  note.lieux:
+    displayName: Lieu
+  note.début:
+    displayName: Début
+views:
+- type: table
+  name: Événements
+  order:
+  - file.name
+  - note.début
+  - note.fin
+  - note.lieux
+  sort:
+  - property: note.début
+    direction: DESC
+- type: table
+  name: Type
+  filters:
+    and:
+    - list(type).contains(this)
+  order:
+  - file.name
+  - note.début
+  - note.lieux
+  sort:
+  - property: note.début
+    direction: DESC
+- type: table
+  name: Lieu
+  filters:
+    and:
+    - list(note["lieux"]).contains(this)
+  order:
+  - file.name
+  - note.début
+  - note.lieux
+  sort:
+  - property: note.début
+    direction: DESC

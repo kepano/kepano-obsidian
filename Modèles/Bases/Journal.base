@@ -1,0 +1,15 @@
+filters:
+  and:
+  - '!file.name.contains("Modèle")'
+  - tags.contains("journal")
+properties:
+  file.name:
+    displayName: Entrée
+  note.création:
+    displayName: Création
+views:
+- type: table
+  name: Tableau
+  order:
+  - file.name
+  - note.création

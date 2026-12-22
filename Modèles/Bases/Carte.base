@@ -1,0 +1,89 @@
+filters:
+  and:
+  - note["catégories"].contains(link("Lieux"))
+  - '!file.name.contains("Modèle")'
+formulas:
+  Icon: list(type)[0].asFile().properties["icône"]
+  Color: list(type)[0].asFile().properties["couleur"]
+properties:
+  note.type:
+    displayName: Type
+  note.évaluation:
+    displayName: Évaluation
+  note.lieux:
+    displayName: Lieu
+  file.name:
+    displayName: Nom
+  note.dernière-activité:
+    displayName: Dernière activité
+views:
+- type: map
+  name: Carte
+  order:
+  - file.name
+  - note.évaluation
+  - note.lieux
+  - type
+  - note.dernière-activité
+  - formula.Icon
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: type
+    direction: ASC
+  - property: note.lieux
+    direction: ASC
+  defaultZoom: 2
+  coordinates: note.coordonnées
+  markerIcon: formula.Icon
+  markerColor: formula.Color
+- type: map
+  name: Lieu
+  filters:
+    or:
+    - list(note["lieux"]).contains(this)
+    - list(note["lieux"]).containsAny(this["associés"])
+  order:
+  - file.name
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: type
+    direction: ASC
+  - property: note.lieux
+    direction: ASC
+  columnSize:
+    file.name: 162
+    note.évaluation: 84
+    note.lieux: 145
+    note.type: 199
+  coordinates: note.coordonnées
+  defaultZoom: 10.6
+  markerIcon: formula.Icon
+  markerColor: formula.Color
+- type: map
+  name: Type
+  filters:
+    and:
+    - list(type).contains(this)
+  order:
+  - file.name
+  - note.évaluation
+  - type
+  - formula.Color
+  sort:
+  - property: note.dernière-activité
+    direction: DESC
+  - property: type
+    direction: ASC
+  - property: note.lieux
+    direction: ASC
+  columnSize:
+    file.name: 162
+    note.évaluation: 84
+    note.lieux: 145
+    note.type: 199
+  coordinates: note.coordonnées
+  defaultZoom: 3.1
+  markerIcon: formula.Icon
+  markerColor: formula.Color

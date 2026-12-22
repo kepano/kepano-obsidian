@@ -1,0 +1,18 @@
+filters:
+  and:
+  - tags.contains("0🌲")
+  - '!file.name.contains("Modèle")'
+properties:
+  file.name:
+    displayName: Nom
+  note.création:
+    displayName: Création
+views:
+- type: table
+  name: Evergreen
+  order:
+  - file.name
+  - note.création
+  sort:
+  - column: note.création
+    direction: DESC
