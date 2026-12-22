@@ -1,50 +1,48 @@
 # Glossaire de référence — kepano-obsidian-fr
 
-Version 1.3 — 22 décembre 2026. Décisions validées en conversation ; les correspondances évidentes complétant les listes ont été établies selon ces conventions. Document de référence de la branche de traduction.
+Version 1.3 — 22 décembre 2026.
 
-Sources : [dépôt original de Kepano](https://github.com/kepano/kepano-obsidian), [article de Kepano](https://stephango.com/vault), audit du fork (arbre Git `473697347a0eaac790a6596229c741b3915f3b77`), [localisation française officielle Obsidian](https://github.com/obsidianmd/obsidian-translations/blob/master/translations/fr.txt), [localisation Web Clipper](https://github.com/obsidianmd/obsidian-clipper/blob/main/src/_locales/fr/messages.json).
+## Terminologie
 
-## Terminologie Obsidian
+Evergreen a volontairement été conservé en anglais.
 
-La localisation officielle prime. Evergreen reste volontairement en anglais.
-
-| Anglais | FR retenu/proposé | Statut |
-| --- | --- | --- |
-| Vault | Coffre | Officiel : interface et Clipper |
-| Template(s) | Modèle(s) | Officiel |
-| Daily notes | Notes quotidiennes | Officiel (module) ; note du jour dans un réglage |
-| Attachments | Pièces jointes | Officiel |
-| Backlinks | Rétroliens | Officiel (module) ; Liens retour dans le menu |
-| Outgoing links | Liens sortants | Officiel |
-| Tags | Mots-clés | Officiel ; clé native tags inchangée |
-| Properties | Propriétés | Officiel |
-| Aliases | Alias | Officiel ; clé native aliases inchangée |
-| Bases | Bases | Officiel |
-| View(s) | Vue(s) | Officiel |
-| Filter | Filtre | Officiel (Bases) |
-| Formula | Formule | Officiel |
-| Display name | Nom d’affichage | Officiel |
-| Sort | Trier | Officiel |
-| Group | Groupe | Officiel |
-| Table | Tableau | Officiel |
-| Cards | Galerie | Officiel |
-| List | Liste | Officiel |
-| Text | Texte | Officiel |
-| Number | Nombre | Officiel |
-| Checkbox | Case à cocher | Officiel |
-| Date & time | Date & heure | Officiel |
-| Unique note creator | Créateur de note unique | Officiel |
-| Plugin | Module | Officiel |
-| Core plugins | Modules principaux | Officiel |
-| Web Clipper | Obsidian Clipper / Web Clipper | Nom de produit |
-| Clipping(s) | Captures | Décision du projet ; mot-clé : captures |
-| Evergreen | Evergreen | Décision utilisateur |
-| Categories | Catégories | Proposition propre à Kepano |
-| References | Références | Proposition propre à Kepano |
-| Related | Notes associées | Proposition propre à Kepano |
-| Everything | Tous les fichiers | Proposition selon le contenu de la Base |
-| Ratings | Évaluations | Proposition |
-| Bottom-up | Approche ascendante | Proposition |
+| Anglais             | FR retenu/proposé              |
+| ------------------- | ------------------------------ |
+| Vault               | Coffre                         |
+| Template(s)         | Modèle(s)                      |
+| Daily notes         | Notes quotidiennes             |
+| Attachments         | Pièces jointes                 |
+| Backlinks           | Rétroliens                     |
+| Outgoing links      | Liens sortants                 |
+| Tags                | Mots-clés                      |
+| Properties          | Propriétés                     |
+| Aliases             | Alias                          |
+| Bases               | Bases                          |
+| View(s)             | Vue(s)                         |
+| Filter              | Filtre                         |
+| Formula             | Formule                        |
+| Display name        | Nom d’affichage                |
+| Sort                | Trier                          |
+| Group               | Groupe                         |
+| Table               | Tableau                        |
+| Cards               | Galerie                        |
+| List                | Liste                          |
+| Text                | Texte                          |
+| Number              | Nombre                         |
+| Checkbox            | Case à cocher                  |
+| Date & time         | Date & heure                   |
+| Unique note creator | Créateur de note unique        |
+| Plugin              | Module                         |
+| Core plugins        | Modules principaux             |
+| Web Clipper         | Obsidian Clipper / Web Clipper |
+| Clipping(s)         | Captures                       |
+| Evergreen           | Evergreen                      |
+| Categories          | Catégories                     |
+| References          | Références                     |
+| Related             | Notes associées                |
+| Everything          | Tous les fichiers              |
+| Ratings             | Évaluations                    |
+| Bottom-up           | Approche ascendante            |
 
 ## Dossiers
 
@@ -60,9 +58,7 @@ La localisation officielle prime. Evergreen reste volontairement en anglais.
 | Templates/Bases | Modèles/Bases |
 | .obsidian | .obsidian |
 
-Arborescence originale conservée, sans numérotation ajoutée.
-
-## Catégories (21)
+## Catégories
 
 | Original | Français |
 | --- | --- |
@@ -88,7 +84,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | Shows | Séries |
 | Trips | Voyages |
 
-## Propriétés présentes ou déclarées (72 clés uniques)
+## Propriétés présentes ou déclarées
 
 | Original | Français |
 | --- | --- |
@@ -165,9 +161,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | `where` | `où` |
 | `year` | `année` |
 
-69 propriétés présentes et 3 déclarées sans occurrence. Minuscules, accents et tirets pour les clés personnalisées ; identifiants techniques conservés (tags, aliases, cssclasses, imdbId, isbn, isbn13, url, twitter). Les types de données demeurent identiques. Les noms de dates (création, publication, capture, acquisition, dernière-activité) désignent des dates, pas des actions.
-
-## Mots-clés (23)
+## Mots-clés
 
 | Original | Français |
 | --- | --- |
@@ -195,7 +189,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | `to-read` | `à-lire` |
 | `trade` | `transaction` |
 
-## Modèles (52)
+## Modèles
 
 | Original | Français |
 | --- | --- |
@@ -252,7 +246,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | Video Game Genre Template | Modèle - Genre de jeu vidéo |
 | Video Game Template | Modèle - Jeu vidéo |
 
-## Fichiers Bases (30)
+## Fichiers Bases
 
 | Original | Français |
 | --- | --- |
@@ -287,7 +281,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | Templates.base | Modèles.base |
 | Trips.base | Voyages.base |
 
-## Vues Bases (75 occurrences, chemins complets)
+## Vues Bases
 
 | Original | Français |
 | --- | --- |
@@ -427,40 +421,6 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | Uses/month | Utilisations/mois |
 | Year | Année |
 
-## Adaptation européenne (validée)
+## Adaptation européenne
 
-- Pieds carrés → mètres carrés : 1 pi² = 0,09290304 m². Renommer sqft et lotsqft comme indiqué ci-dessus.
-- Fahrenheit → Celsius ; livres et onces (masse) → kilogrammes et grammes ; miles → kilomètres. Convertir les valeurs pertinentes, y compris les exemples et formules, selon les unités réellement présentes.
-- Éviter les conversions fictives : aucune valeur vide ne reçoit de valeur inventée. Ne pas convertir arbitrairement une devise sans règle validée.
-
-## Règles d’implémentation
-
-- Conserver la licence MIT et l’attribution. Ne pas présumer que les œuvres de tiers sont couvertes par la MIT ; remplacer les textes de Kevin Kelly et E. M. Forster par des résumés originaux et des liens.
-- Adapter les liens, inclusions, chemins, valeurs de filtres, noms de vues et propriétés ensemble ; ne pas créer les notes absentes intentionnellement.
-- Préserver les types techniques, la syntaxe des modèles, les fonctions et espaces de noms file., note., formula., this. Employer la notation note["nom"] quand une clé accentuée ou composée l’exige ; tester dans Obsidian.
-- Conserver les clés techniques des formules personnalisées ; traduire leurs noms d’affichage.
-- Correctifs de cohérence : monthlyUses / monthly-uses → utilisations-mensuelles ; guest / guests → invités ; length → pages (Livres) ; ratingImdb → scoreImdb ; supprimer la déclaration redondante property.url et conserver note.url. Ces corrections alignent les Bases sur les propriétés existantes, sans modifier la logique de classement.
-- Les clés repérées uniquement dans les Bases après correction sont les champs facultatifs music → musique, plot → intrigue, watchlist → à-voir, et les identifiants scoreImdb, scoreRT. Ne pas inventer de valeurs dans les notes existantes.
-- Traduire les valeurs de statut, sous-types et noms de notes conceptuelles après examen des exemples ; préserver les noms propres, titres officiels, dates et URLs.
-- Les choix évidents de traduction des modèles, noms de vue et libellés de colonnes non explicitement discutés ont été complétés selon le glossaire. Ils pourront être affinés lors de la relecture.
-- Faire un test sans écriture sur main, sur branche de traduction dédiée après accord : contrôler nombres de fichiers, résolution des liens, inclusions des vues, modèles et fonctionnement des Bases.
-
-### Révision 1.1
-
-- Captures (dossier, catégorie, Base et vue), Capture (modèle), captures (mot-clé). Aucune variante « Captures web ».
-- Pièces jointes : terminologie officielle d’Obsidian, confirmée.
-- Exemple de métadonnée recette : 8 parts, tarte de 28 cm. Les contenus de Steph Ango intégrés à son dépôt sous licence MIT sont traduits avec attribution et lien ; les textes tiers sans droits établis sont remplacés par des résumés originaux en français.
-
-### Révision 1.2
-
-- Textes de Steph Ango traduits depuis les versions présentes dans le dépôt original, avec liens vers les sources et alias des titres originaux : Acheter judicieusement ; Entre de bonnes mains ; Les notes Evergreen transforment les idées en objets que l’on peut manipuler ; Tarte aux nectarines au beurre noisette.
-- Captures de Kevin Kelly et extrait de Forster remplacés par des résumés originaux français et références sources (choix utilisateur).
-- Recette : quantités métriques, moule de 28 cm, disque de pâte de 33 cm, températures en degrés Celsius. Les exemples monétaires en dollars restent fidèles au texte et ne sont pas convertis artificiellement.
-- Mise à jour des Bases : remplacer les anciens réglages display et sort.column, corriger la syntaxe du filtre de séries et sélectionner le dossier Modèles avec file.inFolder. Protéger la division du coût par utilisation lorsqu’aucune utilisation n’est renseignée.
-- Quatre catégories de modèles normalisées en listes ; le mois d’activité de Zelda reste indiqué dans le texte sans inventer de jour.
-- Prévoir Obsidian 1.10+ et Maps (module officiel séparé) pour les vues de carte. L’illustration de couverture héritée fait l’objet de la décision ci-dessous.
-
-### Révision 1.3
-
-- Tests fonctionnels dans Obsidian déclarés concluants par le mainteneur.
-- Couverture originale d’*Out of Control* conservée à l’identique dans `Pièces jointes/out-of-control.jpg`, à la demande du mainteneur. Droits de republication non vérifiés.
+- Conversion des mesures pour suivre le système métrique.
