@@ -1,5 +1,6 @@
 ---
-catégories: "[[Applications]]"
+catégories:
+  - "[[Applications]]"
 créateur: ""
 évaluation:
 ---

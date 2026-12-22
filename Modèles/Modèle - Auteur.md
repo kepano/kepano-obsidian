@@ -1,5 +1,6 @@
 ---
-catégories: "[[Personnes]]"
+catégories:
+  - "[[Personnes]]"
 type:
   - "[[Auteurs]]"
 ---

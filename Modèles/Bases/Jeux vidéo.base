@@ -2,13 +2,6 @@ filters:
   and:
   - note["catégories"].contains(link("Jeux vidéo"))
   - '!file.name.contains("Modèle")'
-display:
-  file.name: Jeux vidéo
-  note.année: Année
-  note.créateur: Créateur
-  note.évaluation: Évaluation
-  note.genre: Genre
-  note.dernière-activité: Dernière partie
 views:
 - type: table
   name: Jeux vidéo
@@ -43,3 +36,16 @@ views:
   - note.année
   - note.évaluation
   - note.dernière-activité
+properties:
+  file.name:
+    displayName: Jeux vidéo
+  note.année:
+    displayName: Année
+  note.créateur:
+    displayName: Créateur
+  note.évaluation:
+    displayName: Évaluation
+  note.genre:
+    displayName: Genre
+  note.dernière-activité:
+    displayName: Dernière partie

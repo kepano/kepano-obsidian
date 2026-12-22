@@ -14,5 +14,5 @@ views:
   - file.name
   - note.création
   sort:
-  - column: note.création
-    direction: DESC
+  - direction: DESC
+    property: note.création

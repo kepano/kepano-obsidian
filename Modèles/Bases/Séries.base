@@ -28,12 +28,12 @@ views:
   - note.réalisateur
   - genre
   sort:
-  - column: note.évaluation
-    direction: DESC
-  - column: file.name
-    direction: ASC
-  - column: note.réalisateur
-    direction: ASC
+  - direction: DESC
+    property: note.évaluation
+  - direction: ASC
+    property: file.name
+  - direction: ASC
+    property: note.réalisateur
 - type: table
   name: Favoris
   filters:
@@ -50,7 +50,7 @@ views:
   name: Derniers visionnages
   filters:
     and:
-    - not(empty(note["dernière-activité"]))
+    - '!note["dernière-activité"].isEmpty()'
   order:
   - file.name
   - note.année
@@ -59,8 +59,8 @@ views:
   - note.réalisateur
   - genre
   sort:
-  - column: note.dernière-activité
-    direction: DESC
+  - direction: DESC
+    property: note.dernière-activité
   limit: 20
 - type: table
   name: Acteur

@@ -19,8 +19,8 @@ views:
   - note.dernière-activité
   - note.catégories
   sort:
-  - column: note.dernière-activité
-    direction: DESC
+  - direction: DESC
+    property: note.dernière-activité
   columnSize:
     file.name: 238
 - type: table
@@ -34,6 +34,6 @@ views:
   - note.dernière-activité
   - note.catégories
   sort:
-  - column: note.dernière-activité
-    direction: DESC
+  - direction: DESC
+    property: note.dernière-activité
   limit: 100

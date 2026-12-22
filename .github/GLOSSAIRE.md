@@ -1,6 +1,6 @@
 # Glossaire de référence — kepano-obsidian-fr
 
-Version 1.1 — 22 décembre 2026. Décisions validées en conversation ; les correspondances évidentes complétant les listes ont été établies selon ces conventions. Document de travail avant migration, sans modification du dépôt.
+Version 1.2 — 22 décembre 2026. Décisions validées en conversation ; les correspondances évidentes complétant les listes ont été établies selon ces conventions. Document de travail avant migration, sans modification du dépôt.
 
 Sources : [dépôt original de Kepano](https://github.com/kepano/kepano-obsidian), [article de Kepano](https://stephango.com/vault), audit du fork (arbre Git `473697347a0eaac790a6596229c741b3915f3b77`), [localisation française officielle Obsidian](https://github.com/obsidianmd/obsidian-translations/blob/master/translations/fr.txt), [localisation Web Clipper](https://github.com/obsidianmd/obsidian-clipper/blob/main/src/_locales/fr/messages.json).
 
@@ -435,7 +435,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 
 ## Règles d’implémentation
 
-- Ne pas toucher à la licence MIT ni attribuer à la MIT les articles de tiers capturés. Conserver les sources ; vérifier les droits avant publication d’une traduction intégrale.
+- Conserver la licence MIT et l’attribution. Ne pas présumer que les œuvres de tiers sont couvertes par la MIT ; remplacer les textes de Kevin Kelly et E. M. Forster par des résumés originaux et des liens.
 - Adapter les liens, inclusions, chemins, valeurs de filtres, noms de vues et propriétés ensemble ; ne pas créer les notes absentes intentionnellement.
 - Préserver les types techniques, la syntaxe des modèles, les fonctions et espaces de noms file., note., formula., this. Employer la notation note["nom"] quand une clé accentuée ou composée l’exige ; tester dans Obsidian.
 - Conserver les clés techniques des formules personnalisées ; traduire leurs noms d’affichage.
@@ -449,4 +449,13 @@ Arborescence originale conservée, sans numérotation ajoutée.
 
 - Captures (dossier, catégorie, Base et vue), Capture (modèle), captures (mot-clé). Aucune variante « Captures web ».
 - Pièces jointes : terminologie officielle d’Obsidian, confirmée.
-- Exemple de métadonnée recette : 8 parts, tarte de 28 cm. Les articles et recettes de tiers restent dans leur langue originale tant que leurs droits de traduction et de republication ne sont pas établis.
+- Exemple de métadonnée recette : 8 parts, tarte de 28 cm. Les contenus de Steph Ango intégrés à son dépôt sous licence MIT sont traduits avec attribution et lien ; les textes tiers sans droits établis sont remplacés par des résumés originaux en français.
+
+### Révision 1.2
+
+- Textes de Steph Ango traduits depuis les versions présentes dans le dépôt original, avec liens vers les sources et alias des titres originaux : Acheter judicieusement ; Entre de bonnes mains ; Les notes Evergreen transforment les idées en objets que l’on peut manipuler ; Tarte aux nectarines au beurre noisette.
+- Captures de Kevin Kelly et extrait de Forster remplacés par des résumés originaux français et références sources (choix utilisateur).
+- Recette : quantités métriques, moule de 28 cm, disque de pâte de 33 cm, températures en degrés Celsius. Les exemples monétaires en dollars restent fidèles au texte et ne sont pas convertis artificiellement.
+- Mise à jour des Bases : remplacer les anciens réglages display et sort.column, corriger la syntaxe du filtre de séries et sélectionner le dossier Modèles avec file.inFolder. Protéger la division du coût par utilisation lorsqu’aucune utilisation n’est renseignée.
+- Quatre catégories de modèles normalisées en listes ; le mois d’activité de Zelda reste indiqué dans le texte sans inventer de jour.
+- Prévoir Obsidian 1.10+ et Maps (module officiel séparé) pour les vues de carte. L’illustration de couverture héritée reste à vérifier pour la publication.

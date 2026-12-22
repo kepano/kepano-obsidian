@@ -1,3 +1,3 @@
-Analyse du coût par utilisation, voir [[Buy wisely]]
+Analyse du coût par utilisation, voir [[Acheter judicieusement]]
 
 ![[Produits.base#Coût par utilisation]]

@@ -23,10 +23,10 @@ views:
   - note.statut
   - url
   sort:
-  - column: note.statut
-    direction: ASC
-  - column: note.année
-    direction: DESC
+  - direction: ASC
+    property: note.statut
+  - direction: DESC
+    property: note.année
   columnSize:
     file.name: 209
     note.type: 199

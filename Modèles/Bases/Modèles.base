@@ -1,6 +1,6 @@
 filters:
   and:
-  - file.path.contains("/Modèles")
+  - file.inFolder("Modèles")
 views:
 - type: table
   name: Tableau

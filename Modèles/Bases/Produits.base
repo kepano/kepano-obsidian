@@ -3,9 +3,9 @@ filters:
   - note["catégories"].contains(link("Produits"))
   - '!file.name.contains("Modèle")'
 formulas:
-  Owned: ((now() - note["acquisition"]).months).round()
-  totalUses: note["utilisations-mensuelles"] * formula.Owned.round()
-  perUse: (note["prix"] / formula.totalUses).toFixed(2)
+  Owned: ((now() - note["acquisition"]).months).round(0)
+  totalUses: note["utilisations-mensuelles"] * formula.Owned.round(0)
+  perUse: if(formula.totalUses > 0, (note["prix"] / formula.totalUses).toFixed(2))
 properties:
   note.utilisations-mensuelles:
     displayName: Utilisations/mois

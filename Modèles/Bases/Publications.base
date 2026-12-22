@@ -17,5 +17,5 @@ views:
   - note.statut
   - note.publication
   sort:
-  - column: note.publication
-    direction: DESC
+  - direction: DESC
+    property: note.publication

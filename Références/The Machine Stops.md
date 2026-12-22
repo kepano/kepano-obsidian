@@ -16,12 +16,14 @@ tags:
   - à-lire
 ---
 
-## Citations
+## Commentaire de lecture
 
-Replace "accumulations" with "notifications"
+Remplacer mentalement « accumulations » par « notifications ».
 
-> There were buttons and switches everywhere — buttons to call for food for music, for clothing. There was the hot-bath button, by pressure of which a basin of (imitation) marble rose out of the floor, filled to the brim with a warm deodorized liquid. There was the cold-bath button. There was the button that produced literature. And there were of course the buttons by which she communicated with her friends. The room, though it contained nothing, was in touch with all that she cared for in the world
-> 
-> Vashti’s next move was to turn off the isolation switch, and all the accumulations of the last three minutes burst upon her. The room was filled with the noise of bells, and speaking-tubes. What was the new food like? Could she recommend it? Has she had any ideas lately? Might one tell her one’s own ideas? Would she make an engagement to visit the public nurseries at an early date? — say this day month. 
-> 
-> To most of these questions she replied with irritation — a growing quality in that accelerated age. She said that the new food was horrible. That she could not visit the public nurseries through press of engagements. That she had no ideas of her own but had just been told one-that four stars and three in the middle were like a man: she doubted there was much in it. Then she switched off her correspondents, for it was time to deliver her lecture on Australian music
+## Résumé des passages sélectionnés
+
+Dans le monde imaginé par E. M. Forster, les habitants vivent isolés et dépendent de la Machine pour communiquer, s’informer et satisfaire leurs besoins. Les passages choisis par Kepano montrent Vashti entourée de commandes et submergée par les demandes de ses correspondants. Ils font écho à l’omniprésence contemporaine des sollicitations numériques et à la difficulté de se soustraire à l’urgence permanente.
+
+[Consulter le texte original anglais sur Project Gutenberg](https://www.gutenberg.org/ebooks/72890) (domaine public aux États-Unis ; disponibilité selon le territoire).
+
+*Résumé original en français ; les citations littéraires ne sont pas reproduites.*
