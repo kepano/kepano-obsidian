@@ -6,9 +6,9 @@ L’article original [How I use Obsidian](https://stephango.com/vault) explique 
 
 ## Pour commencer
 
-> Version française : traduction et vérifications statiques terminées ; tests fonctionnels dans Obsidian déclarés concluants par le mainteneur.
+> Version 1.0 : traduction et vérifications statiques terminées ; tests fonctionnels dans Obsidian déclarés concluants par le mainteneur.
 
-1. [Télécharger la branche de traduction](https://github.com/AreBajgl/kepano-obsidian-fr/archive/refs/heads/traduction-fr.zip).
+1. [Télécharger le coffre français](https://github.com/AreBajgl/kepano-obsidian-fr/archive/refs/heads/main.zip).
 2. Décompresser l’archive dans le dossier de son choix.
 3. Ouvrir Obsidian (version 1.10 ou ultérieure), puis ouvrir ce dossier comme coffre.
 4. Si nécessaire, activer les modules principaux **Modèles**, **Notes quotidiennes** et **Bases**.
