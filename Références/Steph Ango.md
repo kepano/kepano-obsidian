@@ -9,9 +9,9 @@ création: 2023-09-12
 twitter: kepano
 url: https://stephango.com/
 ---
-## Captures web
+## Captures
 
-![[Captures web.base#Auteur]]
+![[Captures.base#Auteur]]
 
 ## Réunions
 

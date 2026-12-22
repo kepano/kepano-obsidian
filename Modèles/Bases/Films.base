@@ -88,12 +88,12 @@ views:
   - note.année
   - genre
   - note.évaluation
-  - ratingImdb
+  - scoreImdb
   - note.dernière-activité
   sort:
   - property: file.name
     direction: ASC
-  - property: ratingImdb
+  - property: scoreImdb
     direction: DESC
   columnSize:
     file.name: 283
@@ -127,9 +127,9 @@ views:
   - note.année
   - note.réalisateur
   - genre
-  - ratingImdb
+  - scoreImdb
   sort:
-  - property: ratingImdb
+  - property: scoreImdb
     direction: DESC
 - type: table
   name: Genre

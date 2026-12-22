@@ -1,7 +1,7 @@
 ---
 catégories:
   - "[[Recettes]]"
-  - "[[Captures web]]"
+  - "[[Captures]]"
 cuisine:
   - "[[Américaine]]"
 type:
@@ -11,7 +11,7 @@ ingrédients:
 auteur:
   - "[[Steph Ango]]"
 url: https://stephango.com/brown-butter-nectarine-tart
-portions: 8 slices (11 inch tart)
+portions: 8 parts (tarte de 28 cm)
 évaluation: 7
 publication: 2023-07-30
 création: 2023-09-12

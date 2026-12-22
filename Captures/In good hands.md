@@ -1,6 +1,6 @@
 ---
 catégories:
-  - "[[Captures web]]"
+  - "[[Captures]]"
   - "[[Publications]]"
 auteur:
   - "[[Steph Ango]]"

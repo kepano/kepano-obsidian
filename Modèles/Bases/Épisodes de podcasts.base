@@ -15,8 +15,6 @@ properties:
     displayName: Évaluation
   note.publication:
     displayName: Publication
-  note.guest:
-    displayName: Invité
 views:
 - type: table
   name: Tous les épisodes
@@ -41,12 +39,12 @@ views:
   - note.épisode
   - note.évaluation
   - note.publication
-  - guest
+  - note.invités
 - type: table
   name: Invité
   filters:
     and:
-    - list(guest).contains(this)
+    - list(note["invités"]).contains(this)
   order:
   - file.name
   - note.émission

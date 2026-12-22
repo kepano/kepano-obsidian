@@ -9,9 +9,9 @@ création: 2023-09-12
 
 ![[Livres.base#Auteur]]
 
-# Captures web
+# Captures
 
-![[Captures web.base#Auteur]]
+![[Captures.base#Auteur]]
 
 # Épisodes de podcasts
 

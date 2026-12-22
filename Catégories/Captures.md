@@ -3,4 +3,4 @@ tags:
   - catégories
 ---
 
-![[Captures web.base]]
+![[Captures.base]]

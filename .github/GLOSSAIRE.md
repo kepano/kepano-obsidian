@@ -1,6 +1,6 @@
 # Glossaire de référence — kepano-obsidian-fr
 
-Version 1.0 — 22 décembre 2026. Décisions validées en conversation ; les correspondances évidentes complétant les listes ont été établies selon ces conventions. Document de travail avant migration, sans modification du dépôt.
+Version 1.1 — 22 décembre 2026. Décisions validées en conversation ; les correspondances évidentes complétant les listes ont été établies selon ces conventions. Document de travail avant migration, sans modification du dépôt.
 
 Sources : [dépôt original de Kepano](https://github.com/kepano/kepano-obsidian), [article de Kepano](https://stephango.com/vault), audit du fork (arbre Git `473697347a0eaac790a6596229c741b3915f3b77`), [localisation française officielle Obsidian](https://github.com/obsidianmd/obsidian-translations/blob/master/translations/fr.txt), [localisation Web Clipper](https://github.com/obsidianmd/obsidian-clipper/blob/main/src/_locales/fr/messages.json).
 
@@ -37,7 +37,7 @@ La localisation officielle prime. Evergreen reste volontairement en anglais.
 | Plugin | Module | Officiel |
 | Core plugins | Modules principaux | Officiel |
 | Web Clipper | Obsidian Clipper / Web Clipper | Nom de produit |
-| Clipping(s) | Captures web | Décision du projet ; mot-clé : captures |
+| Clipping(s) | Captures | Décision du projet ; mot-clé : captures |
 | Evergreen | Evergreen | Décision utilisateur |
 | Categories | Catégories | Proposition propre à Kepano |
 | References | Références | Proposition propre à Kepano |
@@ -52,7 +52,7 @@ La localisation officielle prime. Evergreen reste volontairement en anglais.
 | --- | --- |
 | Attachments | Pièces jointes |
 | Categories | Catégories |
-| Clippings | Captures web |
+| Clippings | Captures |
 | Daily | Notes quotidiennes |
 | Notes | Notes |
 | References | Références |
@@ -69,7 +69,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | Albums | Albums |
 | Board games | Jeux de société |
 | Books | Livres |
-| Clippings | Captures web |
+| Clippings | Captures |
 | Companies | Entreprises |
 | Events | Événements |
 | Evergreen | Evergreen |
@@ -206,7 +206,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | Board Game Template | Modèle - Jeu de société |
 | Book Template | Modèle - Livre |
 | City Template | Modèle - Ville |
-| Clipping Template | Modèle - Capture web |
+| Clipping Template | Modèle - Capture |
 | Coffee Template | Modèle - Café |
 | Company Template | Modèle - Entreprise |
 | Conference Session Template | Modèle - Session de conférence |
@@ -261,7 +261,7 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | Backlinks.base | Rétroliens.base |
 | Board games.base | Jeux de société.base |
 | Books.base | Livres.base |
-| Clippings.base | Captures web.base |
+| Clippings.base | Captures.base |
 | Companies.base | Entreprises.base |
 | Daily.base | Notes quotidiennes.base |
 | Events.base | Événements.base |
@@ -304,8 +304,8 @@ Arborescence originale conservée, sans numérotation ajoutée.
 | Books.base#Top rated | Livres.base#Les mieux évalués |
 | Books.base#Author | Livres.base#Auteur |
 | Books.base#Genre | Livres.base#Genre |
-| Clippings.base#Clippings | Captures web.base#Captures web |
-| Clippings.base#Author | Captures web.base#Auteur |
+| Clippings.base#Clippings | Captures.base#Captures |
+| Clippings.base#Author | Captures.base#Auteur |
 | Companies.base#Companies | Entreprises.base#Entreprises |
 | Daily.base#Daily notes | Notes quotidiennes.base#Notes quotidiennes |
 | Daily.base#Monthly | Notes quotidiennes.base#Mensuel |
@@ -439,8 +439,14 @@ Arborescence originale conservée, sans numérotation ajoutée.
 - Adapter les liens, inclusions, chemins, valeurs de filtres, noms de vues et propriétés ensemble ; ne pas créer les notes absentes intentionnellement.
 - Préserver les types techniques, la syntaxe des modèles, les fonctions et espaces de noms file., note., formula., this. Employer la notation note["nom"] quand une clé accentuée ou composée l’exige ; tester dans Obsidian.
 - Conserver les clés techniques des formules personnalisées ; traduire leurs noms d’affichage.
-- Les discordances sources restent des sujets séparés de la traduction : monthlyUses / monthly-uses, guest / guests, scoreImdb / ratingImdb, property.url / note.url. Ne pas les fusionner sans décision ; traduire les variantes de manière distincte ou laisser leur résolution en attente.
-- Les clés repérées uniquement dans les Bases sont à examiner séparément : guest, length, monthlyUses, music, plot, property.url, ratingImdb, scoreImdb, scoreRT, watchlist. Propositions fonctionnelles pour les clés non ambiguës : music → musique ; plot → intrigue ; watchlist → à-voir. Les autres demandent une vérification sémantique ou sont des identifiants de score.
+- Correctifs de cohérence : monthlyUses / monthly-uses → utilisations-mensuelles ; guest / guests → invités ; length → pages (Livres) ; ratingImdb → scoreImdb ; supprimer la déclaration redondante property.url et conserver note.url. Ces corrections alignent les Bases sur les propriétés existantes, sans modifier la logique de classement.
+- Les clés repérées uniquement dans les Bases après correction sont les champs facultatifs music → musique, plot → intrigue, watchlist → à-voir, et les identifiants scoreImdb, scoreRT. Ne pas inventer de valeurs dans les notes existantes.
 - Traduire les valeurs de statut, sous-types et noms de notes conceptuelles après examen des exemples ; préserver les noms propres, titres officiels, dates et URLs.
 - Les choix évidents de traduction des modèles, noms de vue et libellés de colonnes non explicitement discutés ont été complétés selon le glossaire. Ils pourront être affinés lors de la relecture.
 - Faire un test sans écriture sur main, sur branche de traduction dédiée après accord : contrôler nombres de fichiers, résolution des liens, inclusions des vues, modèles et fonctionnement des Bases.
+
+### Révision 1.1
+
+- Captures (dossier, catégorie, Base et vue), Capture (modèle), captures (mot-clé). Aucune variante « Captures web ».
+- Pièces jointes : terminologie officielle d’Obsidian, confirmée.
+- Exemple de métadonnée recette : 8 parts, tarte de 28 cm. Les articles et recettes de tiers restent dans leur langue originale tant que leurs droits de traduction et de republication ne sont pas établis.

@@ -4,10 +4,10 @@ filters:
   - '!file.name.contains("Modèle")'
 formulas:
   Owned: ((now() - note["acquisition"]).months).round()
-  totalUses: monthlyUses * formula.Owned.round()
+  totalUses: note["utilisations-mensuelles"] * formula.Owned.round()
   perUse: (note["prix"] / formula.totalUses).toFixed(2)
 properties:
-  note.monthlyUses:
+  note.utilisations-mensuelles:
     displayName: Utilisations/mois
   formula.Owned:
     displayName: Mois
@@ -33,7 +33,7 @@ views:
   - note.acquisition
   - note.évaluation
   - note.prix
-  - monthlyUses
+  - note.utilisations-mensuelles
   - formula.perUse
   - formula.Owned
   - formula.totalUses
@@ -55,7 +55,7 @@ views:
     file.name: 209
     note.acquisition: 112
     note.prix: 78
-    note.monthlyUses: 123
+    note.utilisations-mensuelles: 123
     formula.perUse: 102
     formula.Owned: 113
     formula.totalUses: 115
@@ -63,11 +63,11 @@ views:
   name: Coût par utilisation
   filters:
     and:
-    - note.monthlyUses > 0
+    - note["utilisations-mensuelles"] > 0
   order:
   - file.name
   - note.acquisition
-  - monthlyUses
+  - note.utilisations-mensuelles
   - note.prix
   - formula.Owned
   - formula.totalUses
@@ -77,14 +77,14 @@ views:
   sort:
   - property: note.acquisition
     direction: ASC
-  - property: monthlyUses
+  - property: note.utilisations-mensuelles
     direction: DESC
   - property: note.évaluation
     direction: DESC
   columnSize:
     file.name: 207
     note.acquisition: 112
-    note.monthlyUses: 131
+    note.utilisations-mensuelles: 131
     note.prix: 78
     formula.Owned: 99
     formula.totalUses: 100
@@ -98,7 +98,7 @@ views:
   - file.name
   - note.évaluation
   - formula.perUse
-  - monthlyUses
+  - note.utilisations-mensuelles
   - note.prix
   - formula.totalUses
   - formula.Owned
@@ -111,11 +111,11 @@ views:
     direction: DESC
   - property: note.acquisition
     direction: DESC
-  - property: monthlyUses
+  - property: note.utilisations-mensuelles
     direction: DESC
   columnSize:
     file.name: 209
-    note.monthlyUses: 82
+    note.utilisations-mensuelles: 82
     formula.totalUses: 115
 - type: table
   name: Type
@@ -126,7 +126,7 @@ views:
   - file.name
   - note.évaluation
   - formula.perUse
-  - monthlyUses
+  - note.utilisations-mensuelles
   - note.prix
   - formula.totalUses
   - formula.Owned
@@ -141,9 +141,9 @@ views:
     direction: DESC
   - property: note.acquisition
     direction: DESC
-  - property: monthlyUses
+  - property: note.utilisations-mensuelles
     direction: DESC
   columnSize:
     file.name: 209
-    note.monthlyUses: 82
+    note.utilisations-mensuelles: 82
     formula.totalUses: 115

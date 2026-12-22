@@ -1,7 +1,7 @@
 ---
 catégories:
   - "[[Publications]]"
-  - "[[Captures web]]"
+  - "[[Captures]]"
 création: 2023-09-14
 url: https://stephango.com/evergreen-notes
 auteur:

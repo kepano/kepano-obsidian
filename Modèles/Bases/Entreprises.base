@@ -5,8 +5,6 @@ filters:
 properties:
   file.name:
     displayName: Entreprise
-  property.url:
-    displayName: Lien
   note.url:
     displayName: URL
   note.personnes:

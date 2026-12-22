@@ -1,6 +1,6 @@
 ---
 catégories:
-  - "[[Captures web]]"
+  - "[[Captures]]"
 auteur:
   - "[[Kevin Kelly]]"
 url: https://kk.org/thetechnium/68-bits-of-unsolicited-advice/

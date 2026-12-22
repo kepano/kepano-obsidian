@@ -1,6 +1,6 @@
 filters:
   and:
-  - note["catégories"].contains(link("Captures web"))
+  - note["catégories"].contains(link("Captures"))
   - '!file.name.contains("Modèle")'
 properties:
   file.name:
@@ -13,7 +13,7 @@ properties:
     displayName: Publication
 views:
 - type: table
-  name: Captures web
+  name: Captures
   order:
   - file.name
   - note.auteur
