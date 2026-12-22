@@ -6,7 +6,7 @@ L’article original [How I use Obsidian](https://stephango.com/vault) explique 
 
 ## Pour commencer
 
-> Version de test : la traduction et les vérifications statiques sont terminées. Les essais dans l’application Obsidian restent à effectuer avant publication sur la branche principale.
+> Version française : traduction et vérifications statiques terminées ; tests fonctionnels dans Obsidian déclarés concluants par le mainteneur.
 
 1. [Télécharger la branche de traduction](https://github.com/AreBajgl/kepano-obsidian-fr/archive/refs/heads/traduction-fr.zip).
 2. Décompresser l’archive dans le dossier de son choix.
@@ -22,4 +22,4 @@ Le [glossaire](.github/GLOSSAIRE.md) décrit les conventions retenues. Les conte
 
 Les deux textes de tiers (Kevin Kelly et E. M. Forster) sont remplacés dans le coffre français par des résumés originaux et des liens vers leurs sources, sans reproduction de leurs passages. Les noms propres, titres d’œuvres et références sont conservés lorsque nécessaire.
 
-La [licence MIT](LICENSE) du dépôt original est conservée. Elle ne constitue pas une garantie de droits sur les œuvres de tiers. L’illustration de couverture d’*Out of Control* provient du coffre original ; ses droits de republication restent à vérifier avant la publication définitive.
+La [licence MIT](LICENSE) du dépôt original est conservée. Elle ne constitue pas une garantie de droits sur les œuvres de tiers. L’illustration de couverture d’*Out of Control* provient du coffre original ; elle est conservée à l’identique à la demande du mainteneur. Ses droits de republication n’ont pas été vérifiés.

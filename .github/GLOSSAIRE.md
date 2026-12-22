@@ -1,6 +1,6 @@
 # Glossaire de référence — kepano-obsidian-fr
 
-Version 1.2 — 22 décembre 2026. Décisions validées en conversation ; les correspondances évidentes complétant les listes ont été établies selon ces conventions. Document de travail avant migration, sans modification du dépôt.
+Version 1.3 — 22 décembre 2026. Décisions validées en conversation ; les correspondances évidentes complétant les listes ont été établies selon ces conventions. Document de référence de la branche de traduction.
 
 Sources : [dépôt original de Kepano](https://github.com/kepano/kepano-obsidian), [article de Kepano](https://stephango.com/vault), audit du fork (arbre Git `473697347a0eaac790a6596229c741b3915f3b77`), [localisation française officielle Obsidian](https://github.com/obsidianmd/obsidian-translations/blob/master/translations/fr.txt), [localisation Web Clipper](https://github.com/obsidianmd/obsidian-clipper/blob/main/src/_locales/fr/messages.json).
 
@@ -458,4 +458,9 @@ Arborescence originale conservée, sans numérotation ajoutée.
 - Recette : quantités métriques, moule de 28 cm, disque de pâte de 33 cm, températures en degrés Celsius. Les exemples monétaires en dollars restent fidèles au texte et ne sont pas convertis artificiellement.
 - Mise à jour des Bases : remplacer les anciens réglages display et sort.column, corriger la syntaxe du filtre de séries et sélectionner le dossier Modèles avec file.inFolder. Protéger la division du coût par utilisation lorsqu’aucune utilisation n’est renseignée.
 - Quatre catégories de modèles normalisées en listes ; le mois d’activité de Zelda reste indiqué dans le texte sans inventer de jour.
-- Prévoir Obsidian 1.10+ et Maps (module officiel séparé) pour les vues de carte. L’illustration de couverture héritée reste à vérifier pour la publication.
+- Prévoir Obsidian 1.10+ et Maps (module officiel séparé) pour les vues de carte. L’illustration de couverture héritée fait l’objet de la décision ci-dessous.
+
+### Révision 1.3
+
+- Tests fonctionnels dans Obsidian déclarés concluants par le mainteneur.
+- Couverture originale d’*Out of Control* conservée à l’identique dans `Pièces jointes/out-of-control.jpg`, à la demande du mainteneur. Droits de republication non vérifiés.

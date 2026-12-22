@@ -1,5 +1,7 @@
 # Protocole de vérification du coffre français
 
+**État de validation (22 décembre 2026) :** tests fonctionnels déclarés concluants par le mainteneur. Le détail de chaque essai n’a pas été vérifié indépendamment.
+
 ## Contrôles statiques effectués
 
 - 52 modèles Markdown ; 30 Bases, 75 vues et 16 formules conservés.
@@ -32,6 +34,6 @@ Ouvrir une copie du coffre de test, pas le coffre personnel. Activer les modules
 - [Migration de la syntaxe Bases 1.9.2](https://obsidian.md/changelog/2025-06-05-desktop-v1.9.2/)
 - [Map view](https://obsidian.md/help/bases/views/map)
 
-## Avant fusion
+## Validation finale
 
-Vérifier le fonctionnement des vues et des expressions dans l'application. Vérifier séparément les droits de republication de la couverture héritée d'Out of Control.
+Tests manuels déclarés concluants par le mainteneur. La couverture d’*Out of Control* est conservée à l’identique à sa demande. Ses droits de republication n’ont pas été vérifiés.
